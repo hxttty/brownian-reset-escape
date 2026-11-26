@@ -1,0 +1,74 @@
+{
+  "critical_reset_distance_as_fraction_of_length": 0.29587585476806844,
+  "all_starts_cutoff_as_fraction_of_length": 0.21132486540518708,
+  "midpoint_tricritical": {
+    "q": 0.8872983346207417,
+    "dimensionless_wait": 0.36031583397703754,
+    "nearest_wall_fraction": 0.02901742744005331
+  },
+  "exact_waiting_time_example": {
+    "derivative_at_zero": "199/20000",
+    "rate_1": {
+      "proved_open_interval": [
+        "1.00478",
+        "1.00479"
+      ],
+      "ratio": 1.0047818054941022
+    },
+    "rate_64": {
+      "proved_open_interval": [
+        "0.93596",
+        "0.93597"
+      ],
+      "ratio": 0.9359635425327654
+    }
+  },
+  "instantaneous_curves_checked": 400,
+  "lattice_comparisons_per_resolution": 200,
+  "max_relative_lattice_error": {
+    "400": 0.0005659365657233462,
+    "800": 0.0001415328909314395,
+    "1600": 3.5386347990606914e-05
+  },
+  "midpoint_wait_threshold_lattice_checks": [
+    {
+      "b": 0.92,
+      "rare_reset_boundary": 0.3398666666666667,
+      "largest_wait_on_rate_grid": 0.33974168753674094,
+      "rate_at_grid_maximum": 0.1
+    },
+    {
+      "b": 0.98,
+      "rare_reset_boundary": 0.39686666666666665,
+      "largest_wait_on_rate_grid": 0.41864813883142993,
+      "rate_at_grid_maximum": 26.10157215682536
+    }
+  ],
+  "abundo_table_8_settings_L1_Dhalf_xR_point2": [
+    {
+      "x": 0.1,
+      "optimal_physical_rate": 14.948508198013332,
+      "minimum_mean": 0.08046367272465067
+    },
+    {
+      "x": 0.2,
+      "optimal_physical_rate": 28.442534634984696,
+      "minimum_mean": 0.12212813931362546
+    },
+    {
+      "x": 0.3,
+      "optimal_physical_rate": 38.54890033066196,
+      "minimum_mean": 0.13840256561298248
+    },
+    {
+      "x": 0.4,
+      "optimal_physical_rate": 43.58347337640431,
+      "minimum_mean": 0.14385204403268975
+    },
+    {
+      "x": 0.5,
+      "optimal_physical_rate": 45.009415019600354,
+      "minimum_mean": 0.14512545523812165
+    }
+  ]
+}

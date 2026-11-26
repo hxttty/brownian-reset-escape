@@ -1,0 +1,32 @@
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*Notes.bib
+
+# Local-only manuscripts, working notes, and submission materials (kept locally)
+manuscript/
+manuscript-pre/
+brownian-escape.tex
+brownian-escape.pdf
+PROOF.md
+research-note.md
+double-rate.html
+rate-switch-preview.png
+SUBMISSION-NOTES*.md
