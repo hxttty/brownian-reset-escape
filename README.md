@@ -2,7 +2,7 @@
 
 Reproducible verification code, exact rational certificates, $10^{-42}$ outward-rounded integer interval arithmetic proofs, high-precision scaling checks, discrete-space lattice validations, and vector figure generators accompanying the manuscript:
 
-> **Xiaoyu He**, *Global phase boundaries, cube-root criticality, and switching between two positive optimal resetting rates in one-dimensional Brownian escape* (2026).
+> **Xiaoyu He** and **Chencheng Bai**, *Global phase boundaries, cube-root criticality, and switching between two positive optimal resetting rates in one-dimensional Brownian escape* (2026).
 
 ---
 
